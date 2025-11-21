@@ -56,10 +56,10 @@
 ## 📫 Contact
 
 - 📍 Dhaka, Bangladesh  
-- 📧 [masumshahriar11@gmail.com](mailto:masumshahriar11@gmail.com)  
+- 📧 [abdurrahman11.bsmrstu@gmail.com](mailto:abdurrahman11.bsmrstu@gmail.com)  
 - 📞 +8801518465254  
 - 🔗 [LinkedIn: Abdur Rahman]([https://www.linkedin.com/in/your-linkedin](https://www.linkedin.com/in/abdur-rahman-771524195/)  
-- 🌐 [Portfolio Website](https://abdurrahman.github.io)
+- 🌐 [Portfolio Website](https://abdurrahman11996.github.io/portfolio/)
 
 ---
 
